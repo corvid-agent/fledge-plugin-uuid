@@ -1,0 +1,25 @@
+[plugin]
+name = "uuid"
+version = "1.1.0"
+description = "Generate UUIDs and random identifiers from the terminal"
+author = "corvid-agent"
+license = "MIT"
+repository = "https://github.com/corvid-agent/fledge-plugin-uuid"
+keywords = ["uuid", "id", "random", "generate", "nanoid"]
+min_fledge_version = "0.10.0"
+
+[plugin.commands.v4]
+description = "Generate a random UUID v4"
+usage = "fledge uuid v4 [--count N] [--upper]"
+
+[plugin.commands.nano]
+description = "Generate a nanoid-style short ID"
+usage = "fledge uuid nano [--length N] [--count N]"
+
+[plugin.commands.hex]
+description = "Generate a random hex string"
+usage = "fledge uuid hex [--length N] [--count N]"
+
+[plugin.commands.timestamp]
+description = "Generate a timestamp-based ID (milliseconds since epoch)"
+usage = "fledge uuid timestamp"
